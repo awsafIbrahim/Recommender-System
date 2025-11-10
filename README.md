@@ -7,7 +7,7 @@
 - Cosine similarity search with fast top-K retrieval
 - Evaluation metrics: Precision@K, Recall@K, MAP@K
 - Reusable Python class and CLI (python main.py --help)
-- Minimal sample dataset included
+
 
 
 
@@ -30,7 +30,3 @@ Given a list of query ids and sets of relevant ids, compute IR metrics:
 python main.py --csv data/sample.csv --evaluate   --id-col id --text-col refined_title   --qrels '[{"qid":1, "relevant":[3,5]}, {"qid":2, "relevant":[1]}]'   --topk 5
 ```
 
-## Notes
-- For your course assignment: if your dataset column differs, pass --text-col accordingly.
-- The class is reusable in other projects via from src.recommender import ContentRecommender.
-- The included demo.ipynb shows interactive usage.
