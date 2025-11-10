@@ -1,7 +1,5 @@
-# Information Retrieval — Content-Based Recommender System
+# Information Retrieval Content-Based Recommender System
 
-A clean, modular implementation of a content-based recommender using TF-IDF and cosine similarity. 
-Designed to be portfolio-ready and easy to run from the command line or a Jupyter Notebook.
 
 ## Features
 - Text preprocessing (lowercasing, punctuation removal, stopwords, optional lemmatization)
